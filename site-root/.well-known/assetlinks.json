@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wikisleepmobile.app",
+      "sha256_cert_fingerprints": [
+        "D8:8F:7E:5F:7B:69:42:30:C4:09:D0:63:9C:D5:A9:31:72:B6:AD:33:EB:6E:88:20:B6:85:3E:B3:7A:14:99:77"
+      ]
+    }
+  }
+]
